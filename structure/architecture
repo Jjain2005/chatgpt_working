@@ -125,18 +125,6 @@ Positional Encoding
       ↓
 Multi-Head Self Attention
 
-
-
-      ↓
-Feed Forward Network
-      ↓
-Repeat Many Layers
-      ↓
-Output Probabilities
-      ↓
-Predicted Next Token
-
-
 these tokens are basically next words we can say 
 
 chatgpt doesn’t really use traditional rag the way most people think.
